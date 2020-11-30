@@ -1,0 +1,1 @@
+pasos para configurar, ejecutar el programa, y crear un JAR ejecutable desde el código almacenado en el repositorio.
