@@ -13,46 +13,46 @@ incluir el diagrama de flujo en la entrega uno, además de describir cada una de
 # Diagrama de Clases:
 ![](https://scontent.fntr8-1.fna.fbcdn.net/v/t1.0-9/129167326_3298812643574033_2700213211534786256_n.jpg?_nc_cat=109&ccb=2&_nc_sid=730e14&_nc_eui2=AeHNTNSwhkZzzjD3rIzTgVILcT_Pv3S7XQ9xP8-_dLtdDymiDzUhLNLZmqK6XvKqBqeB4VVSt-L_ujPgzAxonWIV&_nc_ohc=hAPkDdwY32IAX-ZTJdZ&_nc_ht=scontent.fntr8-1.fna&oh=fbd6fbb87584696f1814d300010d4725&oe=5FEA920E)
 ## Clases:
-### Cita. Se usa para almacenar la información de las citas, así como el doctor y paciente, la fecha y el estatus.
-## Variables:
+## Cita. Se usa para almacenar la información de las citas, así como el doctor y paciente, la fecha y el estatus.
+### Variables:
 * Id
 * Paciente
 * Doctor
 * Fecha
 * Estatus
-## Métodos
+### Métodos
 * Agregar
 * Cancelar
 * Terminar
-### Doctor. Se usa para almacenar los datos de doctores y asignar citas.
-## Variables:
+## Doctor. Se usa para almacenar los datos de doctores y asignar citas.
+### Variables:
 * Id
 * Nombre
 * Apellido
-## Métodos
+### Métodos
 * Agregar
 * Borrar
 * Agendar Cita
-### Paciente. Se usa para almacenar la información de los pacientes y asignarles su cita.
-## Variables:
+## Paciente. Se usa para almacenar la información de los pacientes y asignarles su cita.
+### Variables:
 * Id
 * Nombre
 * Apellido
-## Métodos
+### Métodos
 * Agregar
 * Borrar
 * Visualizar
-### Usuario. Se usa para entrar en el sistema.
-## Variables:
+## Usuario. Se usa para entrar en el sistema.
+### Variables:
 * Id
 * Username
 * Password
-## Métodos
+### Métodos
 * Login
 * Logout
 * Agregar
-### EstatusCita. Se usa para asignarle un doctor y paciente, así como su fecha y un estatus.
-## Variables:
+## EstatusCita. Se usa para asignarle un doctor y paciente, así como su fecha y un estatus.
+### Variables:
 * Id
 * Estatus
 * Descripción
