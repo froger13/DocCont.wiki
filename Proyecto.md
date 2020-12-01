@@ -1,5 +1,5 @@
 incluir el diagrama de flujo en la entrega uno, además de describir cada una de las clases incluidas, su propósito y descripción de sus métodos y variables. 
-# Diagramas de flujo:
+# Diagramas de Flujo:
 ### Login
 ![](https://scontent.fntr8-1.fna.fbcdn.net/v/t1.0-9/127232435_3298782796910351_1475953033918227967_n.jpg?_nc_cat=106&ccb=2&_nc_sid=730e14&_nc_eui2=AeEGiCzSBYdDVxDAlrmPXYFsCkqrkiHqGDQKSquSIeoYNGwBuescPkI-vUQ7rihZ63-8zbUZe1vciazVzPAFTKj7&_nc_ohc=VmeXwjP-Z7kAX9Onk9z&_nc_ht=scontent.fntr8-1.fna&oh=2a000f2a5ad6011b3afd7492db699562&oe=5FEADC5B)
 ### Dar alta a doctores
@@ -11,3 +11,8 @@ incluir el diagrama de flujo en la entrega uno, además de describir cada una de
 ### Agendar una cita
 ![](https://scontent.fntr8-1.fna.fbcdn.net/v/t1.0-9/127912034_3298782733577024_3452950322964738107_n.jpg?_nc_cat=101&ccb=2&_nc_sid=730e14&_nc_eui2=AeE71YtS3KEljlPz79TWIT-_O9G6HNJKOr870boc0ko6vzE2HeuNJ-0__D5GcFmCtehYS36n-SPiJIV7xe_7nXu_&_nc_ohc=adHHgLkcTAsAX-eKl8k&_nc_ht=scontent.fntr8-1.fna&oh=4df66ddb7b1ccc12bfc36b624fdc8c95&oe=5FEAD84B)
 
+# Diagrama de Clases:
+![](https://scontent.fntr8-1.fna.fbcdn.net/v/t1.0-9/129167326_3298812643574033_2700213211534786256_n.jpg?_nc_cat=109&ccb=2&_nc_sid=730e14&_nc_eui2=AeHNTNSwhkZzzjD3rIzTgVILcT_Pv3S7XQ9xP8-_dLtdDymiDzUhLNLZmqK6XvKqBqeB4VVSt-L_ujPgzAxonWIV&_nc_ohc=hAPkDdwY32IAX-ZTJdZ&_nc_ht=scontent.fntr8-1.fna&oh=fbd6fbb87584696f1814d300010d4725&oe=5FEA920E)
+
+# Diagrama de Componentes:
+![](https://scontent.fntr8-1.fna.fbcdn.net/v/t1.0-9/127874936_3298816976906933_3623003969265398401_n.jpg?_nc_cat=106&ccb=2&_nc_sid=730e14&_nc_eui2=AeHD41UcHcQQJJONa5JnTsopk7XdSv6msp2Ttd1K_qaynfUEqpH1x79_hLfiBFpO_rTXhoGjO4krUqU7gO21ktus&_nc_ohc=NvbMJLxrZgMAX8Oi0xW&_nc_ht=scontent.fntr8-1.fna&oh=63f3aa6731d27d66aa6998bdeb23a920&oe=5FEC1976)
